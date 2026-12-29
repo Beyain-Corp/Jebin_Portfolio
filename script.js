@@ -273,7 +273,10 @@ Languages  : English, Tamil
 [PROFESSIONAL CERTIFICATIONS & INDUSTRY CREDENTIALS]
 • Oracle Cloud Infrastructure Certified Foundations Associate — Oracle | Nov 2026 (ID: 333567262OCI26FNDCFA)
 • Oracle Fusion AI Agent Studio Certified Foundations Associate — Oracle | Nov 2026 (ID: 333567262OFAASFA)
-• ServiceNow Micro-Certification — ServiceNow | Dec 2026
+• Micro-Certification - Agentic AI Executive — ServiceNow | Dec 2026
+• Now Assist Executive Micro Cert — ServiceNow | Dec 2026
+• Micro-Certification - Welcome to ServiceNow — ServiceNow | Dec 2026 (credly.com/badges/83d6e57b-f380-47a2-a61d-1282aafb2187/public_url)
+• ServiceNow Badges: Professional Technical Project Manager, Administration Fundamentals, Intro to GenAI, Workflow Data Fabric — ServiceNow | Dec 2026
 • Ethical Hacker — Cisco Networking Academy | Sep 2023
 • Junior Cybersecurity Analyst Career Path — Cisco Networking Academy | Jun 2023
 • Endpoint Security and Network Defense — Cisco Networking Academy | Jun 2023
