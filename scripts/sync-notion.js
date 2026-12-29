@@ -454,13 +454,14 @@ async function convertBlocksToHtml(blocks, articleSlug) {
       }
       case 'code': {
         const codeObj = block.code || {};
-        const text = renderRichText(codeObj.rich_text);
+        const rawCode = (codeObj.rich_text || []).map(function (t) { return t.plain_text || ''; }).join('');
+        const text = escapeHtml(rawCode);
         const language = codeObj.language || 'text';
         htmlParts.push(`
           <div class="article-code-block">
             <div class="article-code-header">
               <span class="article-code-lang"><i class="fa-solid fa-code"></i> ${escapeHtml(language)}</span>
-              <button class="btn-copy-code" type="button" onclick="navigator.clipboard.writeText(this.closest('.article-code-block').querySelector('code').innerText).then(()=>{this.innerHTML='<i class=\\'fa-solid fa-check\\'></i> Copied!';setTimeout(()=>{this.innerHTML='<i class=\\'fa-regular fa-copy\\'></i> Copy'},2000)})">
+              <button class="btn-copy-code" type="button">
                 <i class="fa-regular fa-copy"></i> Copy
               </button>
             </div>
@@ -638,7 +639,8 @@ async function syncNotionArticles() {
     let dateStr = '';
     const dateOptions = { month: 'short', year: 'numeric' };
     if (dateProp && dateProp.date && dateProp.date.start) {
-      const d = new Date(dateProp.date.start);
+      const rawDate = dateProp.date.start;
+      const d = /^\d{4}-\d{2}-\d{2}$/.test(rawDate) ? new Date(`${rawDate}T12:00:00Z`) : new Date(rawDate);
       dateStr = d.toLocaleDateString('en-US', dateOptions);
     } else if (page.last_edited_time || page.created_time) {
       const d = new Date(page.last_edited_time || page.created_time);

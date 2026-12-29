@@ -244,9 +244,9 @@ System Status: ALL SYSTEMS FULLY OPERATIONAL
     whoami: `
 [EXECUTIVE BIO]
 Name       : Jebin Joseph J.
-Degree     : B.E. in Electronics & Communication Engineering (E.C.E.)
-Title      : IT Infrastructure Lead & Systems Administrator
-Domain     : Enterprise Virtualization, Hybrid Cloud Identity & Disaster Recovery
+Degree     : B.E. in Electronics & Communication Engineering (Agni College of Technology, 2014–2018)
+Title      : Systems Administrator | IT Infrastructure & Operations Lead
+Domain     : Virtualization, Cloud, Identity, Backup, Security & IT Support
 Experience : 8+ Years Enterprise IT Experience
 Philosophy : "Learn • Innovate • Lead"
 Values     : Drive Innovation | Deliver Excellence | Value People
@@ -255,47 +255,46 @@ LinkedIn   : https://www.linkedin.com/in/jebinjosephj
 GitHub     : https://github.com/Beyain-Corp
 Instagram  : https://www.instagram.com/jebin_j_joseph/
 Location   : Chennai, Tamil Nadu, India
-Personal   : Nationality: Indian | Marital Status: Married | Blood Group: O+
-Languages  : Tamil & English
+Languages  : English, Tamil
     `,
     skills: `
-[CORE COMPETENCIES & TECHNICAL ARSENAL]
-• Virtualization & Systems : VMware ESXi & vCenter 7.x/8.x, Windows Server (2012–2025), Linux (Ubuntu, CentOS), Hyper-V, High Availability (HA/DRS)
-• Cloud & Identity Gov     : Oracle Cloud Infrastructure (OCI), Microsoft Entra ID (Azure AD), Microsoft 365, Exchange Online, Hostinger, Hybrid Sync (Azure AD Connect), Conditional Access, MFA, IAM
-• Storage & DR             : Dell EMC PowerStore, NetApp ONTAP SAN/NAS (iSCSI/NFS/FC), Commvault Backup & Recovery, Replication, DR Automation, RTO/RPO SLA Adherence
-• Security & Compliance    : SentinelOne (EDR/XDR), Sophos Firewall & Enterprise VPN, Vulnerability Mitigation, GxP Audit Readiness, GPO Hardening, Zero-Trust
-• Networking & Core        : Active Directory Domain Services (AD DS), DNS, DHCP, Enterprise VPN, TCP/IP, Routing/VLANs, Websense URL Filtering
-• ITSM & Automation        : ITIL v4 Framework, OrchidRDM Session Optimizer, Incident & Change Management, SLA Tracking, Lansweeper, GitHub, Jenkins CI/CD, Shell Scripting, Notion
+[TECHNICAL SKILLS]
+• Operating Systems        : Windows Server 2012–2025, Linux (Ubuntu, CentOS, RHEL)
+• Virtualization           : VMware vSphere, ESXi & vCenter 7.x/8.x, HA, DRS, vMotion, Hyper-V, Proxmox
+• Cloud                    : Microsoft Azure (VMs, VNets), AWS (EC2, VPC, CloudWatch), Oracle Cloud Infrastructure (OCI)
+• Identity & Collaboration : Active Directory, GPO, Microsoft Entra ID (Azure AD), Azure AD Connect, Conditional Access, MFA, RBAC, Microsoft 365, Exchange Online
+• Networking               : TCP/IP, DNS, DHCP, VLAN, VPN, Sophos Firewall, Websense URL filtering
+• Storage, Backup & DBs    : SAN, NAS, iSCSI, NFS, Fibre Channel, Dell EMC PowerStore, NetApp ONTAP, Commvault, Microsoft SQL Server
+• Security & Compliance    : SentinelOne EDR/XDR, Patch Management, CIS Hardening, Zero Trust, GxP Audit Readiness
+• Automation & DevOps      : PowerShell, Bash, Jenkins, Git, GitHub, Docker
+• ITSM & Monitoring        : ServiceNow, Jira, Confluence, ITIL v4, Incident & Change Management, RCA, SCCM, Lansweeper, Tableau
     `,
     certs: `
 [PROFESSIONAL CERTIFICATIONS & INDUSTRY CREDENTIALS]
-• Oracle Cloud Infrastructure Certified Foundations Associate — Oracle University (2026–2028)
-  Compute instances, VCN networking, IAM governance, security lists & cloud economics. ID: 333567262OCI26FNDCFA
-• Oracle Fusion AI Agent Studio Certified Foundations Associate — Oracle University (Rel 1 & Rel 26-2)
-  Autonomous AI agent workflows, Fusion applications integration & enterprise orchestration. ID: 333567262OFAASFA
-• Deploying Claude Enterprise with Confidence — Claude Academy / Anthropic (Issued Nov 2026)
-  Enterprise AI deployment, data privacy & access boundary governance. Verification: academy.claude.com/verify/d37eb7a9f98a181f672c42711ea9c9a0
-• Cisco Junior Cybersecurity Analyst Career Path — Cisco Networking Academy
-  Threat intelligence analysis, SOC operations, network defense & incident handling.
-• Cisco Endpoint Security — Cisco Networking Academy
-  Enterprise EDR/XDR defense, malware mitigation & automated host containment.
-• Cisco Ethical Hacker — Cisco Networking Academy
-  Vulnerability assessment methodologies, reconnaissance & defensive posture validation.
-• Cisco Introduction to Cybersecurity — Cisco Networking Academy
-  Enterprise defense fundamentals, Zero-Trust architecture & data privacy governance.
+• Oracle Cloud Infrastructure Certified Foundations Associate — Oracle | Nov 2026 (ID: 333567262OCI26FNDCFA)
+• Oracle Fusion AI Agent Studio Certified Foundations Associate — Oracle | Nov 2026 (ID: 333567262OFAASFA)
+• ServiceNow Micro-Certification — ServiceNow | Dec 2026
+• Ethical Hacker — Cisco Networking Academy | Sep 2023
+• Junior Cybersecurity Analyst Career Path — Cisco Networking Academy | Jun 2023
+• Endpoint Security and Network Defense — Cisco Networking Academy | Jun 2023
+• AZ-400: Development for Enterprise DevOps (course completion) — Microsoft | Nov 2026
+• Deploying Claude Enterprise with Confidence (course) — Anthropic | Nov 2026 (academy.claude.com/verify/d37eb7a9f98a181f672c42711ea9c9a0)
     `,
     experience: `
 [CAREER TRAJECTORY]
-1. [Feb 2024 - Present] Orchid Pharma Ltd — IT Executive (Infrastructure & Operations)
-   • 99.9% virtualization uptime, 1,000+ Entra ID accounts, GxP Commvault DR (<1h RPO / <4h RTO), OrchidRDM GUI
+1. [Feb 2024 - Present]  Orchid Pharma Ltd — IT Executive (Infrastructure & Operations)
+   • 50+ VMs at 99.9% uptime, ESXi 7.x->8.x rolling upgrades, 1,000+ M365/Entra ID accounts,
+     Commvault DR (<1h RPO / <4h RTO), SentinelOne, CIS hardening, GxP audits, 98%+ SLA, 30% overhead cut
 2. [Jan 2022 - Feb 2024] Norwin Technologies — Technical Analyst (Cloud Infrastructure & Monitoring)
-   • Multi-tenant AWS/Azure observability, SLA escalation mitigation, Tableau analytics
-3. [Aug 2019 - Jan 2022] Orchid Pharma Ltd — Technical Support Engineer (Systems & Operations)
-   • Enterprise server fleet, SCCM OS imaging, SAP MM support, trained 40+ staff
-4. [May 2018 - May 2019] Cinehive Web Technologies — Digital Image & Systems Technician
-   • High-capacity storage arrays, high-throughput video transcoding clusters, archive restoration
-5. [Oct 2017 - Apr 2018] Reliance Digital Retail Ltd — IT Consultant (Final-Year Internship / Part-Time)
-   • Hardware lifecycle, vendor warranty contracts, POS terminal reliability, executive reporting
+   • Multi-tenant AWS/Azure monitoring, ServiceNow (99% SLA), Tableau capacity dashboards, Jira & Confluence
+3. [Jun 2021 - Jan 2022] Orchid Pharma Ltd (via BVR Public Consulting) — Server Support Engineer (Team Leader)
+   • Bare-metal Windows/Linux builds, VMware ESXi/Hyper-V/Proxmox, AD, DNS, file/print/web, SQL Server
+4. [Aug 2019 - May 2021] Orchid Pharma Ltd (via Andromeda Info Services) — Technical Support Specialist
+   • Windows/Linux servers, AD/DNS/DHCP, Commvault & Websense, SCCM imaging, SAP MM, trained 40+ staff
+5. [May 2018 - May 2019] Cinehive Web Technologies Pvt Ltd — Digital Imaging Technician
+   • High-capacity storage arrays, video transcoding clusters, scheduled archive restorations
+6. [Oct 2017 - Apr 2018] Reliance Digital Retail Ltd — IT Consultant (Final-Year Internship, Part-Time)
+   • IT hardware assets, vendor warranty contracts, POS terminal reliability, weekly status reports
     `,
     contact: `
 [DIRECT COMMUNICATION CHANNELS]
@@ -332,26 +331,25 @@ Downloading Jebin Joseph J.'s official CV...
 File: assets/docs/Jebin_Joseph_Resume.pdf
 Triggering direct download in browser...
     `,
-    articles: `
+    articles: () => {
+      const list = Object.values(articlesDatabase);
+      if (!list.length) {
+        return `
 [ENGINEERING ARTICLES & TECHNICAL INSIGHTS]
-1. Designing Multi-Site VMware ESXi 8.x HA & DRS Clusters for 99.9% Production Uptime
-   • Category: Virtualization & Compute | Read: 6 min
-   • Key Focus: DRS affinity, multi-NIC vMotion, SAN datastore heartbeats
+No Notion articles published yet.
+Articles synced from Notion will appear here automatically.
+        `;
+      }
+      const formatted = list.map((art, idx) =>
+        `${idx + 1}. ${art.title}\n   • Category: ${art.category || 'Engineering'} | Read: ${art.readTime || '3 min'} | Date: ${art.date || ''}`
+      ).join('\n\n');
+      return `
+[ENGINEERING ARTICLES & TECHNICAL INSIGHTS]
+${formatted}
 
-2. Implementing Zero-Trust & Geofenced Conditional Access in Microsoft Entra ID
-   • Category: Cloud Identity & Security | Read: 5 min
-   • Key Focus: 1,000+ hybrid accounts, geofencing, phishing-resistant MFA
-
-3. Disaster Recovery Architecture: Achieving Sub-Hour RPO & 4-Hour RTO with Commvault
-   • Category: Storage & Disaster Recovery | Read: 7 min
-   • Key Focus: GxP compliance, 21 CFR Part 11, automated immutable backups
-
-4. Infrastructure Automation: Streamlining Systems Provisioning with Jenkins & Bash
-   • Category: Automation & DevOps | Read: 4 min
-   • Key Focus: CI/CD SysAdmin orchestration, baseline patching, zero-touch setup
-
-* Click any "Read Full Article" button in the Technical Insights section above to open full writeups!
-    `,
+* Click any "Read Insight" button in the Engineering Articles section above to open full writeups!
+      `;
+    },
     time: () => {
       const now = new Date();
       const fullDate = new Intl.DateTimeFormat('en-US', {
@@ -452,7 +450,10 @@ Status        : 100% HEALTHY & SYNCHRONIZED
 
     if (content) {
       trackEvent('terminal_command', { command: cmd });
-      responseLine.innerHTML = `<pre style="font-family: inherit; margin: 0.35rem 0; white-space: pre-wrap; color: #38bdf8;">${content.trim()}</pre>`;
+      const pre = document.createElement('pre');
+      pre.style.cssText = 'font-family: inherit; margin: 0.35rem 0; white-space: pre-wrap; color: #38bdf8;';
+      pre.textContent = content.trim();
+      responseLine.appendChild(pre);
       if (cmd === 'resume') {
         const link = document.createElement('a');
         link.href = 'assets/docs/Jebin_Joseph_Resume.pdf';
@@ -515,15 +516,7 @@ function escapeHtml(string) {
 /* --------------------------------------------------------------------------
    7. Technical Articles Database & Reader Modal
    -------------------------------------------------------------------------- */
-const articlesDatabase = {
-  'article-project24': {
-    title: 'Project24',
-    category: 'Info-Test',
-    readTime: '5mins',
-    date: 'Nov 2026',
-    content: '<p>This is myself Jebin. You can find me near Perumbakkam.</p>'
-  }
-};
+const articlesDatabase = {};
 
 function initArticleReader() {
   const modal = document.getElementById('articleModal');
@@ -800,7 +793,8 @@ function initResumeModal() {
       e.preventDefault();
       modal.classList.add('active');
       document.body.style.overflow = 'hidden';
-      if (modalIframe && !modalIframe.getAttribute('src')) {
+      const iframeSrc = modalIframe ? modalIframe.getAttribute('src') : '';
+      if (modalIframe && (!iframeSrc || iframeSrc === 'about:blank')) {
         modalIframe.setAttribute('src', 'assets/docs/Jebin_Joseph_Resume.pdf?v=' + Date.now());
       }
       trackEvent('view_resume_modal', { source: 'button_click' });
@@ -839,10 +833,10 @@ function initContactForm() {
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const name = document.getElementById('formName').value;
-      const email = document.getElementById('formEmail').value;
-      const subject = document.getElementById('formSubject').value;
-      const message = document.getElementById('formMessage').value;
+      const name = document.getElementById('formName').value.trim();
+      const email = document.getElementById('formEmail').value.trim();
+      const subject = document.getElementById('formSubject').value.trim() || 'Portfolio Inquiry';
+      const message = document.getElementById('formMessage').value.trim();
 
       trackEvent('submit_contact_form', { method: 'email', subject_length: subject.length });
 
